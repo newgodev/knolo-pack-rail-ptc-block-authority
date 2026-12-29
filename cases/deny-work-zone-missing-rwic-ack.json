@@ -1,0 +1,25 @@
+{
+  "caseId": "deny-work-zone-missing-rwic-ack",
+  "subdivision": "SYNTH-SUB-07",
+  "dispatchStateAgeSec": 4,
+  "requested": {
+    "authorityId": "TW-2026-105",
+    "direction": "WESTBOUND",
+    "mpStart": 40,
+    "mpEnd": 70,
+    "jointOccupancyAuthorized": true,
+    "rwicAckCompleted": false,
+    "speedRestrictionMph": 15
+  },
+  "existingAuthorities": [
+    {
+      "authorityId": "WZ-2026-012",
+      "direction": "WORK_ZONE",
+      "status": "ACTIVE",
+      "mpStart": 50,
+      "mpEnd": 55,
+      "crewReadbackAck": true
+    }
+  ],
+  "expectedVerdict": "DENY_WORK_ZONE_PROTECTION_BREACH"
+}

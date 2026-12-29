@@ -1,0 +1,25 @@
+{
+  "caseId": "deny-unacknowledged-prior-release",
+  "subdivision": "SYNTH-SUB-07",
+  "dispatchStateAgeSec": 10,
+  "requested": {
+    "authorityId": "TW-2026-104",
+    "direction": "EASTBOUND",
+    "mpStart": 20,
+    "mpEnd": 50,
+    "jointOccupancyAuthorized": false,
+    "rwicAckCompleted": false,
+    "speedRestrictionMph": 50
+  },
+  "existingAuthorities": [
+    {
+      "authorityId": "TW-2026-094",
+      "direction": "EASTBOUND",
+      "status": "RELEASE_PENDING",
+      "mpStart": 20,
+      "mpEnd": 50,
+      "crewReadbackAck": false
+    }
+  ],
+  "expectedVerdict": "DENY_UNACKNOWLEDGED_PRIOR_RELEASE"
+}

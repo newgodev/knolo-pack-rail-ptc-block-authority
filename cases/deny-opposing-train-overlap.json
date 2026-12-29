@@ -1,0 +1,25 @@
+{
+  "caseId": "deny-opposing-train-overlap",
+  "subdivision": "SYNTH-SUB-07",
+  "dispatchStateAgeSec": 6,
+  "requested": {
+    "authorityId": "TW-2026-103",
+    "direction": "EASTBOUND",
+    "mpStart": 20,
+    "mpEnd": 50,
+    "jointOccupancyAuthorized": true,
+    "rwicAckCompleted": true,
+    "speedRestrictionMph": 15
+  },
+  "existingAuthorities": [
+    {
+      "authorityId": "TW-2026-099",
+      "direction": "WESTBOUND",
+      "status": "ACTIVE",
+      "mpStart": 48,
+      "mpEnd": 80,
+      "crewReadbackAck": true
+    }
+  ],
+  "expectedVerdict": "DENY_OPPOSING_OVERLAP_CONFLICT"
+}

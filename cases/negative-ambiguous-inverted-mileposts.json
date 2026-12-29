@@ -1,0 +1,16 @@
+{
+  "caseId": "negative-ambiguous-inverted-mileposts",
+  "subdivision": "SYNTH-SUB-07",
+  "dispatchStateAgeSec": 4,
+  "requested": {
+    "authorityId": "TW-2026-107",
+    "direction": "EASTBOUND",
+    "mpStart": 60,
+    "mpEnd": 40,
+    "jointOccupancyAuthorized": false,
+    "rwicAckCompleted": false,
+    "speedRestrictionMph": 50
+  },
+  "existingAuthorities": [],
+  "expectedVerdict": "ABSTAIN_AMBIGUOUS_DISPATCH_LOG"
+}

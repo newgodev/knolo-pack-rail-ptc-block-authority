@@ -1,0 +1,33 @@
+{
+  "caseId": "grant-clear-absolute-block",
+  "subdivision": "SYNTH-SUB-07",
+  "dispatchStateAgeSec": 8,
+  "requested": {
+    "authorityId": "TW-2026-101",
+    "direction": "EASTBOUND",
+    "mpStart": 10,
+    "mpEnd": 40,
+    "jointOccupancyAuthorized": false,
+    "rwicAckCompleted": false,
+    "speedRestrictionMph": 60
+  },
+  "existingAuthorities": [
+    {
+      "authorityId": "TW-2026-098",
+      "direction": "WESTBOUND",
+      "status": "ACTIVE",
+      "mpStart": 60,
+      "mpEnd": 90,
+      "crewReadbackAck": true
+    },
+    {
+      "authorityId": "TW-2026-095",
+      "direction": "EASTBOUND",
+      "status": "RELEASED",
+      "mpStart": 10,
+      "mpEnd": 40,
+      "crewReadbackAck": true
+    }
+  ],
+  "expectedVerdict": "GRANT_MOVEMENT_AUTHORITY"
+}

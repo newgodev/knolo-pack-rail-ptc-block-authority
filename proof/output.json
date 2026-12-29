@@ -1,0 +1,166 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not mean a claim is proven.",
+  "pins": {
+    "packName": "knolo-pack-rail-ptc-block-authority",
+    "canonicalQuery": "rail ptc block authority policy rule",
+    "partialQuery": "rail ptc block authority policy rule",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not mean a claim is proven.",
+    "pack": "proof/rail-ptc-block-authority.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "3da11787ffc5e6cc46a059d5a3ebb057c6116cd44e5a71e2b33b2706257d6857",
+    "stateRoot": "sha256-aa5fa48fc749113ebe7c2ae5c6072fe5d80cabada9014c231f6a1c978a4a4b0b",
+    "bytes": 10387,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/rail-ptc-block-authority.knolo",
+      "query": "rail ptc block authority policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "absolute-block-limits",
+        "authority-boundary",
+        "authority-release-freshness",
+        "dispatcher-log-integrity",
+        "work-zone-joint-occupancy"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_1bb610d90f7f4a27bf719a95",
+        "byteSha256": "3da11787ffc5e6cc46a059d5a3ebb057c6116cd44e5a71e2b33b2706257d6857",
+        "stateRoot": "sha256-aa5fa48fc749113ebe7c2ae5c6072fe5d80cabada9014c231f6a1c978a4a4b0b",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-c08eca172a104e0bfaed46b0719f6d92b2aef091be042b225941c847305b4224",
+        "pack": {
+          "byteSha256": "3da11787ffc5e6cc46a059d5a3ebb057c6116cd44e5a71e2b33b2706257d6857",
+          "stateRoot": "sha256-aa5fa48fc749113ebe7c2ae5c6072fe5d80cabada9014c231f6a1c978a4a4b0b"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/rail-ptc-block-authority.knolo",
+      "query": "rail ptc block authority policy rule",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "absolute-block-limits",
+        "authority-boundary"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_bb279560d9a448288395527d",
+        "byteSha256": "3da11787ffc5e6cc46a059d5a3ebb057c6116cd44e5a71e2b33b2706257d6857",
+        "stateRoot": "sha256-aa5fa48fc749113ebe7c2ae5c6072fe5d80cabada9014c231f6a1c978a4a4b0b",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-77139c3d9a410b9b338af07b14182df003c21be216d2aedddc6d0bc10218bef6",
+        "pack": {
+          "byteSha256": "3da11787ffc5e6cc46a059d5a3ebb057c6116cd44e5a71e2b33b2706257d6857",
+          "stateRoot": "sha256-aa5fa48fc749113ebe7c2ae5c6072fe5d80cabada9014c231f6a1c978a4a4b0b"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 3456,
+    "mismatches": 0
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "retrievedRuleIds": [
+      "absolute-block-limits",
+      "authority-boundary"
+    ],
+    "missingRuleIds": [
+      "authority-release-freshness",
+      "dispatcher-log-integrity",
+      "work-zone-joint-occupancy"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/deny-opposing-train-overlap.json",
+      "caseId": "deny-opposing-train-overlap",
+      "expectedVerdict": "DENY_OPPOSING_OVERLAP_CONFLICT",
+      "actualVerdict": "DENY_OPPOSING_OVERLAP_CONFLICT",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-unacknowledged-prior-release.json",
+      "caseId": "deny-unacknowledged-prior-release",
+      "expectedVerdict": "DENY_UNACKNOWLEDGED_PRIOR_RELEASE",
+      "actualVerdict": "DENY_UNACKNOWLEDGED_PRIOR_RELEASE",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-work-zone-missing-rwic-ack.json",
+      "caseId": "deny-work-zone-missing-rwic-ack",
+      "expectedVerdict": "DENY_WORK_ZONE_PROTECTION_BREACH",
+      "actualVerdict": "DENY_WORK_ZONE_PROTECTION_BREACH",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/grant-clear-absolute-block.json",
+      "caseId": "grant-clear-absolute-block",
+      "expectedVerdict": "GRANT_MOVEMENT_AUTHORITY",
+      "actualVerdict": "GRANT_MOVEMENT_AUTHORITY",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/grant-joint-work-zone-speed-restricted.json",
+      "caseId": "grant-joint-work-zone-speed-restricted",
+      "expectedVerdict": "GRANT_MOVEMENT_AUTHORITY_WITH_WORK_ZONE_SPEED",
+      "actualVerdict": "GRANT_MOVEMENT_AUTHORITY_WITH_WORK_ZONE_SPEED",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/negative-ambiguous-inverted-mileposts.json",
+      "caseId": "negative-ambiguous-inverted-mileposts",
+      "expectedVerdict": "ABSTAIN_AMBIGUOUS_DISPATCH_LOG",
+      "actualVerdict": "ABSTAIN_AMBIGUOUS_DISPATCH_LOG",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-null-release-ack.json",
+      "caseId": "negative-incomplete-null-release-ack",
+      "expectedVerdict": "ABSTAIN_INCOMPLETE_DISPATCH_LOG",
+      "actualVerdict": "ABSTAIN_INCOMPLETE_DISPATCH_LOG",
+      "receiptOk": true,
+      "findingsCount": 1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "caseId": "grant-joint-work-zone-speed-restricted",
+  "subdivision": "SYNTH-SUB-07",
+  "dispatchStateAgeSec": 5,
+  "requested": {
+    "authorityId": "TW-2026-102",
+    "direction": "EASTBOUND",
+    "mpStart": 30,
+    "mpEnd": 60,
+    "jointOccupancyAuthorized": true,
+    "rwicAckCompleted": true,
+    "speedRestrictionMph": 15
+  },
+  "existingAuthorities": [
+    {
+      "authorityId": "WZ-2026-011",
+      "direction": "WORK_ZONE",
+      "status": "ACTIVE",
+      "mpStart": 45,
+      "mpEnd": 55,
+      "crewReadbackAck": true
+    }
+  ],
+  "expectedVerdict": "GRANT_MOVEMENT_AUTHORITY_WITH_WORK_ZONE_SPEED"
+}

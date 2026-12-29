@@ -1,0 +1,23 @@
+{
+  "packName": "knolo-pack-rail-ptc-block-authority",
+  "canonicalQuery": "rail ptc block authority policy rule",
+  "partialQuery": "rail ptc block authority policy rule",
+  "license": "Apache-2.0",
+  "allowPrivateUsed": false,
+  "disclaimer": "A receipt is an integrity check; it does not mean a claim is proven.",
+  "pack": "proof/rail-ptc-block-authority.knolo",
+  "policy": "proof/policy.json",
+  "exportReport": "proof/export-report.json",
+  "sha256": "3da11787ffc5e6cc46a059d5a3ebb057c6116cd44e5a71e2b33b2706257d6857",
+  "stateRoot": "sha256-aa5fa48fc749113ebe7c2ae5c6072fe5d80cabada9014c231f6a1c978a4a4b0b",
+  "bytes": 10387,
+  "chunks": 5,
+  "findings": [],
+  "overrides": [],
+  "toolVersions": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.14",
+    "@knolo/core": "6.2.8",
+    "@knolo/mcp": "0.2.7"
+  }
+}

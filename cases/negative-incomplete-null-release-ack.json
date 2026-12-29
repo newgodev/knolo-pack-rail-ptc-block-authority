@@ -1,0 +1,25 @@
+{
+  "caseId": "negative-incomplete-null-release-ack",
+  "subdivision": "SYNTH-SUB-07",
+  "dispatchStateAgeSec": 6,
+  "requested": {
+    "authorityId": "TW-2026-106",
+    "direction": "EASTBOUND",
+    "mpStart": 10,
+    "mpEnd": 30,
+    "jointOccupancyAuthorized": false,
+    "rwicAckCompleted": false,
+    "speedRestrictionMph": 55
+  },
+  "existingAuthorities": [
+    {
+      "authorityId": "TW-2026-091",
+      "direction": "WESTBOUND",
+      "status": "RELEASE_PENDING",
+      "mpStart": 15,
+      "mpEnd": 35,
+      "crewReadbackAck": null
+    }
+  ],
+  "expectedVerdict": "ABSTAIN_INCOMPLETE_DISPATCH_LOG"
+}
